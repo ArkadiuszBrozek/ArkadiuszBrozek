@@ -1,16 +1,18 @@
-## Hi there 👋
+# Arkadiusz Brozek
 
-<!--
-**ArkadiuszBrozek/ArkadiuszBrozek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cyber Security Professional in Traaining | HND Cyber Security Student
 
-Here are some ideas to get you started:
+## Overview
+Aspiring Cyber Security Engineer currently preparing for Higher National Diploma (HND) in Cyber Security (commencing August 2026). Focused on developing practical skills in network security, Linux administration, and security automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Technial Interests
+* **Network Security:** Firewall configurations, iintrusion detection and secure architecture.
+* **Operating System:** Hardening and administration of Linux/Unix environments.
+* **Automation:** Scripting for security tasks using Python and Bash.
+* **Version Control** Managing infrastructure and code via Git/GitHub.
+
+## Learning Objectives (Pre-HND)
+- [x] Set up and configure GitHub verion control environment
+- [ ] Mastser basic Linux command-line operations
+- [ ] Begin Python scripting fundamentals for security tasks
+
